@@ -1,0 +1,29 @@
+illness,area,pop2025,onset_week,weeks_running,value,base_mean,rise,c2
+COVID-19,Gaines - Andrews,42870,2026-12-12,1,2.86,0.39,2.47,9.7
+COVID-19,Wichita (Wichita Falls) - Montague,197786,2026-12-12,1,1.77,0.56,1.21,4.8
+COVID-19,Anderson - Cherokee,135458,2026-12-12,1,1.92,0.68,1.24,3.5
+Influenza,Hale - Castro,43995,2026-11-21,4,14.52,0.86,13.66,19.3
+Influenza,Tom Green (San Angelo) - Runnels,160937,2026-11-28,3,5.42,0.97,4.45,15.7
+Influenza,Brewster - Presidio,16602,2026-11-28,3,7.14,0.32,6.82,11.5
+Influenza,Deaf Smith - Parmer,28304,2026-12-05,2,11.25,1.24,10.01,10.4
+Influenza,El Paso (El Paso) - Hudspeth,883610,2026-11-28,3,5.07,1.07,4.0,9.0
+Influenza,Midland (Midland) - Pecos,211532,2026-12-05,2,6.39,1.17,5.22,8.8
+Influenza,Howard - Glasscock,31632,2026-11-21,4,7.92,1.01,6.91,8.3
+Influenza,Taylor (Abilene) - Jones,223508,2026-12-12,1,6.42,1.26,5.16,8.3
+Influenza,Potter (Amarillo) - Randall,358570,2026-10-31,7,7.39,1.37,6.02,7.0
+Influenza,Nolan - Mitchell,26756,2026-11-28,3,6.61,1.13,5.48,6.5
+Influenza,Lubbock (Lubbock) - Hockley,403243,2026-11-14,5,7.99,1.9,6.09,6.2
+Influenza,Gray - Wheeler,29642,2026-12-12,1,4.61,1.22,3.39,4.2
+Influenza,Nacogdoches - Shelby,108055,2026-10-24,8,8.56,2.58,5.98,3.8
+Influenza,Uvalde,24963,2026-11-14,5,9.53,2.13,7.4,3.7
+Influenza,Kerr - Gillespie,108688,2026-11-07,6,3.96,1.21,2.75,3.7
+Influenza,Anderson - Cherokee,135458,2026-10-31,7,8.31,2.53,5.78,3.6
+Influenza,Ector (Odessa) - Reeves,209158,2026-12-05,2,3.16,1.1,2.06,3.6
+Influenza,Maverick - Val Verde,109786,2026-12-12,1,3.34,1.01,2.33,3.2
+Influenza,Gaines - Andrews,42870,2026-11-21,4,4.68,1.64,3.04,3.2
+RSV,Maverick - Val Verde,109786,2026-11-28,3,1.11,0.08,1.03,5.1
+RSV,Wilbarger - Hardeman,16817,2026-12-05,2,0.75,0.0,0.75,3.8
+RSV,Lubbock (Lubbock) - Hockley,403243,2026-12-12,1,0.87,0.14,0.73,3.7
+RSV,Gaines - Andrews,42870,2026-12-12,1,0.78,0.08,0.7,3.2
+RSV,Howard - Glasscock,31632,2026-12-12,1,2.37,0.56,1.81,3.2
+RSV,Victoria (Victoria) - Calhoun,182473,2026-12-12,1,0.8,0.17,0.63,3.1

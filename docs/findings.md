@@ -24,3 +24,11 @@ Weekly adaptation of EARS C2: baseline = weeks t-3 to t-9 (7 weeks, 2-week guard
 - Areas with flu alerts are falling (37, 33, 25, 19 over the last 4 weeks); RSV alerts are rising (3, 4, 7, 6).
 - Early warning: in 2024-25, 23 HSAs alerted for flu before the statewide series, median 5 weeks earlier (max 8). Other seasons and illnesses: about 2-3 weeks. 2022-23 can't be judged (first 9 weeks unscorable).
 - Small areas do not alert more than large ones (flu: 12.8% vs 14.1% of weeks), because C2 scales by each area's own SD. RSV is the exception (5.6% vs 3.7%).
+
+## Alert tuning (scripts/09, results/fig4, results/active_signals.csv, results/alert_tuning_summary.csv)
+Rules on top of raw EARS C2 alerts: (1) minimum rise of 1.0 percentage point above the baseline mean (0.5 for RSV); (2) count only the first week of each run of alerts ("new signal").
+- 56 HSAs: 3,685 raw alerts -> 3,142 after the minimum rise -> 1,111 new signals (30%). Across Texas: 16.8 alerts per week -> 5.0 new signals per week.
+- RSV rule removed nothing: the 0.2 SD floor already forces any C2 > 3 alert to rise at least 0.6 points. A higher RSV limit is a possible next step.
+- Early warning kept: e.g. flu 2024-25, 26 HSAs signaled a median 3 weeks (max 7) before the statewide series.
+- Week ending Dec 12, 2026: 19 active flu signals, about 14 in West Texas and the Panhandle (Amarillo, Lubbock, Midland, Odessa, El Paso, Abilene, San Angelo, Hale-Castro at 14.5%); none in the Houston, Dallas, Fort Worth, San Antonio or Austin HSAs. Longest runs: Nacogdoches-Shelby 8 weeks, Amarillo and Anderson-Cherokee 7. 3 new COVID signals (largest Gaines-Andrews) and 6 RSV signals. Gaines-Andrews (~43,000 people) is active for all three illnesses.
+- Dec 2022 spike in Figure 4 is an artifact: the first scorable week, when flu was already high everywhere.
