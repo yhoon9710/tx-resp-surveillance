@@ -1,0 +1,62 @@
+hsa_nci_id,hsa,n_counties,pop2022,pop2023,pop2024,pop2025,has_data
+408,"Harris (Houston), TX - Fort Bend, TX",8,6659901,6824950,6999124,7113340,True
+453,"Dallas (Dallas), TX - Collin, TX",8,4445477,4551321,4656929,4725357,True
+434,"Tarrant (Fort Worth), TX - Johnson, TX",5,2598218,2649746,2700698,2732043,True
+410,"Bexar (San Antonio), TX - Guadalupe, TX",12,2531803,2581079,2628478,2659054,True
+425,"Travis (Austin), TX - Williamson, TX",6,2210414,2262264,2317686,2360502,True
+495,"Denton (Denton), TX - Wise, TX",3,1098759,1135750,1171871,1197585,True
+427,"Hidalgo (Mcallen), TX - Starr, TX",2,954315,967158,980010,987868,True
+415,"El Paso (El Paso), TX - Hudspeth, TX",4,873936,878892,885664,883610,True
+437,"Nueces (Corpus Christi), TX - San Patricio, TX",9,544604,546411,547836,548539,True
+452,"Bell (Killeen), TX - Coryell, TX",4,520372,528561,532442,537755,True
+505,"Brazoria (Lake Jackson), TX - Wharton, TX",3,466559,478560,489671,497603,True
+413,"Jefferson (Beaumont), TX - Orange, TX",6,460304,462760,464559,464782,True
+441,"Smith (Tyler), TX - Henderson, TX",4,436834,444455,451539,456962,True
+520,"Cameron (Brownsville), TX - Willacy, TX",2,446038,448917,453022,453917,True
+406,"Lubbock (Lubbock), TX - Hockley, TX",13,392264,395558,399502,403243,True
+462,"McLennan (Waco), TX - Hill, TX",6,369722,374404,377419,379839,True
+532,"Galveston, TX",1,357747,362263,367367,372207,True
+464,"Brazos (Bryan), TX - Washington, TX",5,345650,353104,357121,360016,True
+510,"Hays (San Marcos), TX - Caldwell, TX",2,317549,332172,347278,359540,True
+405,"Potter (Amarillo), TX - Randall, TX",15,353570,355437,356947,358570,True
+538,"Webb (Laredo), TX - Zapata, TX",3,287026,290368,298979,299532,True
+454,"Gregg (Longview), TX - Rusk, TX",4,243402,245971,248075,248377,True
+449,"Angelina, TX - Walker, TX",4,233861,238021,239357,239814,True
+428,"Taylor (Abilene), TX - Jones, TX",9,217803,220696,222034,223508,True
+492,"Midland (Midland), TX - Pecos, TX",5,196814,202465,207860,211532,True
+517,"Comal, TX",1,184600,193849,201486,209166,True
+444,"Ector (Odessa), TX - Reeves, TX",5,196546,201056,206014,209158,True
+420,"Wichita (Wichita Falls), TX - Montague, TX",8,196852,197771,197853,197786,True
+930,"Grayson (Sherman), TX - Fannin, TX",2,180496,184930,189643,192878,True
+433,"Victoria (Victoria), TX - Calhoun, TX",7,180248,181386,182132,182473,True
+426,"Tom Green (San Angelo), TX - Runnels, TX",12,159744,160033,160694,160937,True
+509,"Anderson, TX - Cherokee, TX",3,130922,133742,135082,135458,True
+485,"Harrison (Marshall), TX - Cass, TX",3,108163,109353,109927,110503,True
+516,"Maverick, TX - Val Verde, TX",3,108399,108918,109483,109786,True
+506,"Kerr, TX - Gillespie, TX",7,106408,107418,108112,108688,True
+447,"Nacogdoches, TX - Shelby, TX",4,107099,107875,108148,108055,True
+925,"Bowie (Texarkana), TX",1,91623,91688,92676,92696,True
+489,"Navarro, TX - Freestone, TX",2,74752,76095,77183,77992,True
+931,"Lamar, TX - Red River, TX",3,67496,68385,68741,68868,True
+465,"Titus, TX - Morris, TX",4,66676,67273,67847,68070,True
+507,"Erath, TX - Comanche, TX",2,57781,58342,58283,58343,True
+468,"Brown, TX - Coleman, TX",4,56609,56401,57099,56993,False
+513,"Bee, TX - Karnes, TX",2,46058,46359,47671,47533,True
+490,"Fayette, TX - Colorado, TX",2,45867,46662,46948,46898,True
+481,"Hale, TX - Castro, TX",3,44497,44376,44443,43995,True
+937,"Gaines, TX - Andrews, TX",2,40450,41184,42070,42870,True
+479,"Palo Pinto, TX - Jack, TX",2,38050,39007,39763,40354,True
+518,"Howard, TX - Glasscock, TX",2,31907,31857,31713,31632,True
+501,"Leon, TX - Madison, TX",2,29853,30326,30918,31120,True
+460,"Gray, TX - Wheeler, TX",4,29758,29759,29749,29642,True
+491,"Deaf Smith, TX - Parmer, TX",2,28065,28048,28146,28304,True
+503,"Nolan, TX - Mitchell, TX",3,27037,26952,26782,26756,True
+536,"Uvalde, TX",1,24863,24946,24965,24963,True
+514,"Terry, TX - Yoakum, TX",2,18927,18996,19138,19158,False
+458,"Wilbarger, TX - Hardeman, TX",3,17098,17043,16884,16817,True
+526,"Brewster, TX - Presidio, TX",3,17206,17132,16922,16602,True
+519,"Scurry, TX",1,16220,16179,16157,16162,False
+512,"Childress, TX - Hall, TX",3,10972,10869,10754,10604,True
+531,"Dimmit, TX",1,8377,8293,8216,8024,True
+935,"Lipscomb, TX",1,2856,2916,2901,2955,False
+524,"Collingsworth, TX",1,2585,2545,2567,2487,False

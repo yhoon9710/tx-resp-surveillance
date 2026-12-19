@@ -42,3 +42,13 @@ Some small rural HSAs show extreme jumps (e.g., Dimmit COVID 25% in one week). T
 
 ## Issue 4: Unclear column names
 `percent_visits_smoothed` is smoothed Combined and `percent_visits_smoothed_1` is smoothed influenza. Columns were renamed in the `ed_typed` table (`pct_covid`, `pct_flu`, `pct_rsv`, `pct_combined`).
+
+## Step 4: Population and record matching (Dec 18, 2026)
+Source: U.S. Census Bureau, Vintage 2025 county population estimates (co-est2025-alldata.csv, population as of July 1 of each year). Download: scripts/04_download_population.sh. Matching: scripts/05_match_population.py.
+
+- Census file: 254 Texas counties, no duplicate FIPS; county populations sum to the state total (31,709,821 in 2025).
+- CDC data: 254 counties, each with exactly one FIPS code and one HSA; no missing FIPS.
+- Matching on 5-digit FIPS: 254 of 254 matched, all names identical. Reverse check by name: 0 counties with the same name but a different FIPS. No fixes needed.
+- 61 HSAs total; 56 have data. The 5 with no data (Brown-Coleman, Terry-Yoakum, Scurry, Lipscomb, Collingsworth) have 97,755 people, so HSAs with data cover 99.7% of the Texas population.
+- HSA sizes range from 7.1 million (Harris-Fort Bend) down to 8,024 (Dimmit). Dimmit is also where Step 3 found the impossible value, consistent with small areas being noisy. Anomaly detection must account for this.
+- Saved: DuckDB tables pop_county, county_match, hsa_population; results/county_match.csv, results/hsa_population.csv.
